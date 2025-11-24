@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2025-11-05 12:04:28</sys_created_on>
+        <sys_id>f8f101999f4132107f44fda26124ab37</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>now.safety-ws.*.canvas_user</sys_name>
+        <sys_package display_value="Safety" source="x_snc_safety">ac7904dde42611107f448c3c6eac08ec</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Safety">ac7904dde42611107f448c3c6eac08ec</sys_scope>
+        <sys_security_acl display_value="now.safety-ws.*">2cf101999f4132107f44fda26124ab31</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_f8f101999f4132107f44fda26124ab37</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-11-05 12:04:28</sys_updated_on>
+        <sys_user_role display_value="canvas_user" name="canvas_user">8536f54bc713330072b211d4d8c26080</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
