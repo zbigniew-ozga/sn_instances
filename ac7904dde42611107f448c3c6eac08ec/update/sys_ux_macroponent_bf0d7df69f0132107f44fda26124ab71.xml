@@ -2477,6 +2477,200 @@
                         "composition": [
                             {
                                 "definition": {
+                                    "id": "22c67d9a1e515fef66442e1469bed3a2",
+                                    "type": "MACROPONENT"
+                                },
+                                "elementId": "dropdown_1",
+                                "elementLabel": "Dropdown 1",
+                                "eventMappings": [
+                                    {
+                                        "eventMappingId": "toDNSfTiDUmaajjsgBsgTiffsDt",
+                                        "isConfiguration": false,
+                                        "offRowStorageId": null,
+                                        "sourceEventApiName": "sn_dropdown.NOW_DROPDOWN#SELECTED_ITEMS_SET",
+                                        "sourceEventCorrelationId": null,
+                                        "sourceEventDefinition": {
+                                            "apiName": "sn_dropdown.NOW_DROPDOWN#SELECTED_ITEMS_SET",
+                                            "id": null,
+                                            "type": "UXEVENT"
+                                        },
+                                        "sourceEventSysId": null,
+                                        "targets": [
+                                            {
+                                                "broker": null,
+                                                "clientScript": null,
+                                                "clientTransformScript": "",
+                                                "conditional": null,
+                                                "declarativeAction": null,
+                                                "event": {
+                                                    "apiName": "sn_uxf.MACROPONENT_STATE_UPDATE_REQUESTED",
+                                                    "payload": {
+                                                        "container": {
+                                                            "propName": {
+                                                                "type": "JSON_LITERAL",
+                                                                "value": "selected_location"
+                                                            },
+                                                            "value": {
+                                                                "binding": {
+                                                                    "address": [
+                                                                        "value"
+                                                                    ]
+                                                                },
+                                                                "type": "EVENT_PAYLOAD_BINDING"
+                                                            }
+                                                        },
+                                                        "type": "MAP_CONTAINER"
+                                                    },
+                                                    "sysId": "32408b42ff7a10109046e490703bf176"
+                                                },
+                                                "operation": null,
+                                                "targetId": "aafftNjeehhReeBEFOjjddQLRnnaUGwt",
+                                                "type": "EVENT"
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "isHidden": {
+                                    "type": "JSON_LITERAL",
+                                    "value": null
+                                },
+                                "preset": null,
+                                "propertyValues": {
+                                    "bare": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "configAria": {
+                                        "container": {
+                                            "panel": {
+                                                "container": {
+                                                    "aria-label": {
+                                                        "type": "TRANSLATION_LITERAL",
+                                                        "value": {
+                                                            "code": null,
+                                                            "comment": "",
+                                                            "message": "Options"
+                                                        }
+                                                    }
+                                                },
+                                                "type": "MAP_CONTAINER"
+                                            }
+                                        },
+                                        "type": "MAP_CONTAINER"
+                                    },
+                                    "disabled": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "hideCaret": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "hideLabel": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "icon": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "globe-fill"
+                                    },
+                                    "items": {
+                                        "script": {
+                                            "apiVersion": "2.0.0",
+                                            "controllerElementId": null,
+                                            "inlineScript": null,
+                                            "scriptSysId": "c7565fe71d1132107f44ad4bb2b85983",
+                                            "target": null
+                                        },
+                                        "type": "CLIENT_TRANSFORM_SCRIPT"
+                                    },
+                                    "label": {
+                                        "type": "TRANSLATION_LITERAL",
+                                        "value": {
+                                            "code": null,
+                                            "comment": "",
+                                            "message": ""
+                                        }
+                                    },
+                                    "labelPosition": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "top"
+                                    },
+                                    "labelSize": {
+                                        "type": "JSON_LITERAL",
+                                        "value": ""
+                                    },
+                                    "landmark": {
+                                        "type": "JSON_LITERAL",
+                                        "value": null
+                                    },
+                                    "manageOpened": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "manageSelectedItems": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "opened": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "panelFitProps": {
+                                        "type": "JSON_LITERAL",
+                                        "value": {}
+                                    },
+                                    "placeholder": {
+                                        "type": "TRANSLATION_LITERAL",
+                                        "value": {
+                                            "code": null,
+                                            "comment": "",
+                                            "message": "Select a Location to filter Safety Issues"
+                                        }
+                                    },
+                                    "search": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "none"
+                                    },
+                                    "select": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "single"
+                                    },
+                                    "selectedItems": {
+                                        "type": "JSON_LITERAL",
+                                        "value": []
+                                    },
+                                    "showPadding": {
+                                        "type": "JSON_LITERAL",
+                                        "value": false
+                                    },
+                                    "size": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "md"
+                                    },
+                                    "tooltipContent": {
+                                        "type": "JSON_LITERAL",
+                                        "value": null
+                                    },
+                                    "variant": {
+                                        "type": "JSON_LITERAL",
+                                        "value": "secondary"
+                                    }
+                                },
+                                "slot": null,
+                                "styles": {
+                                    "default": {
+                                        "align-self": "center",
+                                        "padding": "var(--now-scalable-space--lg)",
+                                        "padding-bottom": "var(--now-scalable-space--lg)",
+                                        "padding-left": "var(--now-scalable-space--lg)",
+                                        "padding-right": "var(--now-scalable-space--lg)",
+                                        "padding-top": "var(--now-scalable-space--lg)"
+                                    }
+                                }
+                            },
+                            {
+                                "definition": {
                                     "id": "66ee7d86e81f696c9f9be19d8424cc0d",
                                     "type": "MACROPONENT"
                                 },
@@ -2518,8 +2712,27 @@
                                         "value": []
                                     },
                                     "fixedQuery": {
-                                        "type": "JSON_LITERAL",
-                                        "value": "state!=closed_complete"
+                                        "transform": {
+                                            "operands": {
+                                                "container": [
+                                                    {
+                                                        "type": "JSON_LITERAL",
+                                                        "value": "state!=closed_complete^location="
+                                                    },
+                                                    {
+                                                        "binding": {
+                                                            "address": [
+                                                                "selected_location"
+                                                            ]
+                                                        },
+                                                        "type": "STATE_BINDING"
+                                                    }
+                                                ],
+                                                "type": "LIST_CONTAINER"
+                                            },
+                                            "operator": "CONCAT"
+                                        },
+                                        "type": "CLIENT_TRANSFORM"
                                     },
                                     "groupByField": {
                                         "type": "JSON_LITERAL",
@@ -2729,7 +2942,7 @@
                                         "value": {
                                             "code": null,
                                             "comment": "",
-                                            "message": "My Open Issues"
+                                            "message": "Open Safety Issues by Location"
                                         }
                                     },
                                     "maxCharLimit": {
@@ -2813,6 +3026,9 @@
                             "default": {
                                 "children": null,
                                 "items": [
+                                    {
+                                        "element_id": "dropdown_1"
+                                    },
                                     {
                                         "element_id": "list_1"
                                     }
@@ -2965,7 +3181,64 @@
     }
 ]</composition>
         <da_relay_models/>
-        <data>[]</data>
+        <data>[
+    {
+        "definition": {
+            "id": "546cccd25310101024e5ddeeff7b123b",
+            "type": "GRAPHQL"
+        },
+        "elementId": "issue_locations",
+        "elementLabel": "Issue Locations",
+        "eventMappings": [],
+        "inputValues": {
+            "avgField": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "encodedQuery": {
+                "type": "JSON_LITERAL",
+                "value": "state!=closed_complete"
+            },
+            "groupBy": {
+                "type": "JSON_LITERAL",
+                "value": "location"
+            },
+            "having": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "maxField": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "minField": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "orderBy": {
+                "type": "JSON_LITERAL",
+                "value": ""
+            },
+            "queryCategory": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "returnRowCount": {
+                "type": "JSON_LITERAL",
+                "value": true
+            },
+            "sumField": {
+                "type": "JSON_LITERAL",
+                "value": null
+            },
+            "table": {
+                "type": "JSON_LITERAL",
+                "value": "x_snc_safety_issue"
+            }
+        },
+        "readEvaluationMode": "EAGER"
+    }
+]</data>
         <description/>
         <disable_auto_reflow>false</disable_auto_reflow>
         <dispatched_events/>
@@ -3031,9 +3304,6 @@
   "message" : "Issue",
   "comment" : ""
 }, {
-  "message" : "My Open Issues",
-  "comment" : ""
-}, {
   "message" : "My Open Issues by Location",
   "comment" : ""
 }, {
@@ -3041,6 +3311,15 @@
   "comment" : ""
 }, {
   "message" : "No data available.",
+  "comment" : ""
+}, {
+  "message" : "Open Safety Issues by Location",
+  "comment" : ""
+}, {
+  "message" : "Options",
+  "comment" : ""
+}, {
+  "message" : "Select a Location to filter Safety Issues",
   "comment" : ""
 }, {
   "message" : "Unassigned Safety Issues",
@@ -3051,20 +3330,33 @@
         <root_component_definition/>
         <schema_version>1.0.0</schema_version>
         <state_persistence_config/>
-        <state_properties>[]</state_properties>
+        <state_properties>[
+    {
+        "description": null,
+        "fieldType": "string",
+        "initialValue": {
+            "type": "JSON_LITERAL",
+            "value": null
+        },
+        "label": "newClientStateParam1",
+        "name": "selected_location",
+        "shape": "",
+        "valueType": "string"
+    }
+]</state_properties>
         <style_config>{}</style_config>
         <sys_class_name>sys_ux_macroponent</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-11-10 08:13:36</sys_created_on>
         <sys_id>bf0d7df69f0132107f44fda26124ab71</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>13</sys_mod_count>
         <sys_name>Safety Landing Page Safety Admins</sys_name>
         <sys_package display_value="Safety" source="x_snc_safety">ac7904dde42611107f448c3c6eac08ec</sys_package>
         <sys_policy/>
         <sys_scope display_value="Safety">ac7904dde42611107f448c3c6eac08ec</sys_scope>
         <sys_update_name>sys_ux_macroponent_bf0d7df69f0132107f44fda26124ab71</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2025-11-10 08:40:21</sys_updated_on>
+        <sys_updated_on>2025-11-25 12:37:25</sys_updated_on>
     </sys_ux_macroponent>
     <sys_translated_text action="delete_multiple" query="documentkey=bf0d7df69f0132107f44fda26124ab71"/>
 </record_update>
