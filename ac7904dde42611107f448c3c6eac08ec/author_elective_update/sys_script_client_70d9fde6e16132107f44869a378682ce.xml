@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>refreshListView</name>
+        <order/>
+        <script><![CDATA[function handler({api, event, helpers, imports}) {  
+ api.setState('refreshList', {timestamp: Date.now()});
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-04 09:55:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>70d9fde6e16132107f44869a378682ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>refreshListView</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Safety" source="x_snc_safety">ac7904dde42611107f448c3c6eac08ec</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Safety">ac7904dde42611107f448c3c6eac08ec</sys_scope>
+        <sys_update_name>sys_script_client_70d9fde6e16132107f44869a378682ce</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-04 09:55:34</sys_updated_on>
+        <table/>
+        <type/>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Safety">ac7904dde42611107f448c3c6eac08ec</application>
+        <file_path/>
+        <instance_id>bfe4f6db479dfa90068d21b2846d4396</instance_id>
+        <instance_name>nowlearning-nlinst03501775-2x9wt-0001</instance_name>
+        <name>sys_script_client_70d9fde6e16132107f44869a378682ce</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field/&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;refreshListView&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function handler({api, event, helpers, imports}) {  
+ api.setState('refreshList', {timestamp: Date.now()});
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2025-12-04 09:55:34&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;70d9fde6e16132107f44869a378682ce&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;refreshListView&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Safety" source="x_snc_safety"&gt;ac7904dde42611107f448c3c6eac08ec&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Safety"&gt;ac7904dde42611107f448c3c6eac08ec&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_70d9fde6e16132107f44869a378682ce&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2025-12-04 09:55:34&lt;/sys_updated_on&gt;&lt;table/&gt;&lt;type/&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>337850139</payload_hash>
+        <record_name>refreshListView</record_name>
+        <reverted_from/>
+        <source>f38b1bdff0d132107f44e854f9732cbc</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-04 09:55:35</sys_created_on>
+        <sys_id>a78abd2ae16132107f44869a37868210</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ae8c9de490000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-04 09:55:35</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>ab8abd2ae6613210583067bd7f81b40f</update_guid>
+        <update_guid_history>ab8abd2ae6613210583067bd7f81b40f:337850139</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-12-04 11:21:38</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>02034752a9dc451080952fa201d00671</sys_id>
+        <sys_metadata>70d9fde6e16132107f44869a378682ce</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>refreshListView</sys_name>
+        <sys_package display_value="Safety" source="x_snc_safety">ac7904dde42611107f448c3c6eac08ec</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Safety">ac7904dde42611107f448c3c6eac08ec</sys_scope>
+        <sys_scope_delete display_value="">2d00b60413884324b9472eeae5982069</sys_scope_delete>
+        <sys_update_name>sys_script_client_70d9fde6e16132107f44869a378682ce</sys_update_name>
+        <sys_update_version display_value="sys_script_client_70d9fde6e16132107f44869a378682ce">a78abd2ae16132107f44869a37868210</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-12-04 11:21:38</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

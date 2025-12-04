@@ -5,7 +5,7 @@
         <description/>
         <disable_auto_reflow>true</disable_auto_reflow>
         <event_mappings>[]</event_mappings>
-        <macroponent display_value="Default">bf0d7df69f0132107f44fda26124ab71</macroponent>
+        <macroponent display_value="Safety Landing Page Safety Admins">bf0d7df69f0132107f44fda26124ab71</macroponent>
         <macroponent_config>{
     "bare": {
         "type": "JSON_LITERAL",
